@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    background: #f7f7f7;
+    color: #111;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e7e7e7;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+button {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f1f1f1;
+}
+
+label.upload {
+    border: 1px dashed #999;
+    padding: 8px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #fff;
+}
+
+input.search {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    min-width: 240px;
+}
+
+small.muted {
+    color: #555;
+}
+
+.err {
+    color: #b00020;
+    margin-top: 8px;
+    white-space: pre-wrap;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+th {
+    cursor: pointer;
+    user-select: none;
+}
+
+th:hover {
+    background: #fafafa;
+}
+
+.warn {
+    background: #fff8db;
+    border: 1px solid #f2d27a;
+    padding: 10px;
+    border-radius: 10px;
+    color: #3b2f00;
+    font-size: 14px;
+}
